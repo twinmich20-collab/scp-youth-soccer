@@ -496,7 +496,9 @@
   .wsched-card h3 { font-size: 30px; letter-spacing: -0.04em; line-height: 1.05; margin-top: 14px; }
   .wsched-time { margin: 12px 0 0; font-size: 17px; font-weight: 700; color: var(--navy); }
   .wsched-dates { margin: 4px 0 0; font-size: 14px; color: var(--navy-70); }
-  .reg-window { margin-top: 22px; background: var(--gray); border-top: 3px solid var(--gold); border-radius: 6px; padding: 16px 20px; max-width: 520px; }
-  .reg-window p { margin: 0; font-size: 16px; line-height: 1.5; color: var(--navy); }
+  .reg-window { margin-top: 22px; display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; max-width: 520px; }
+  .reg-window .rw-item { background: var(--paper); padding: 14px 18px; display: flex; flex-direction: column; gap: 4px; }
+  .reg-window .rw-label { font-family: var(--mono); font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--navy-50); }
+  .reg-window .rw-value { font-family: var(--display); font-weight: 800; font-size: 17px; letter-spacing: -0.01em; line-height: 1.25; color: var(--navy); }
   .wsched-desc { margin: 14px 0 0; font-size: 14.5px; line-height: 1.6; color: var(--navy-70); }
   @media (min-width: 780px) { .wsched-grid { grid-template-columns: repeat(3, 1fr); } }
