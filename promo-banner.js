@@ -11,7 +11,7 @@
     + '      <div class="promo-slide on" data-slide="0">'
     + '        <div class="promo-img"><image-slot id="promo-winterrec" src="images/slots/winter-indoor-photo.jpg" shape="rect" fit="cover" placeholder="Drop the Winter Indoor banner graphic"></image-slot></div>'
     + '        <div class="promo-text">'
-    + '          <span class="promo-badge promo-badge-gold">Winter Indoor · Registration Dec 7 – Jan 3</span>'
+    + '          <span class="promo-badge promo-badge-gold">Registration Dec 7 – Jan 3</span>'
     + '          <h2>Winter Indoor — Saturdays in the <span class="masque" style="color:var(--red);">gym.</span></h2>'
     + '          <p>Saturday indoor soccer for ages 3–11 at the David Brearley High School gym, January 30 – March 13 (7 weeks). Each player gets a ball and a t-shirt. <strong>Space is very limited.</strong></p>'
     + ''
