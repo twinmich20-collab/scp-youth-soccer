@@ -63,7 +63,7 @@
       ],
       notes: [
         'Mini Stars: Saturdays 11:05 AM – 12:05 PM, Jan 30 – Mar 13. Little Stars: Saturdays 12:15 PM – 1:15 PM, Jan 30 – Mar 13. Future Stars: Wednesdays 7:30 PM – 8:30 PM, Jan 27 – Mar 10.',
-        'Two trainers every session, focused on ball skills and individual technique.',
+        'Two trainers per group (12:1 player-to-coach ratio), focused on ball skills and individual technique.',
         'Indoor sneakers only. No cleats.',
         'Each player gets a t-shirt and a ball.',
         '<strong>Space is very limited.</strong> Once we reach max capacity we won\'t be able to add more players.',
