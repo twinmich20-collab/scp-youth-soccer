@@ -64,7 +64,7 @@
       notes: [
         'Mini Stars: Saturdays 11:05 AM – 12:05 PM, Jan 30 – Mar 13. Little Stars: Saturdays 12:15 PM – 1:15 PM, Jan 30 – Mar 13. Future Stars: Wednesdays 7:30 PM – 8:30 PM, Jan 27 – Mar 10.',
         'Two trainers per group. Mini and Little Stars: an introduction to soccer, 12:1 player-to-coach ratio. Future Stars: a skills clinic for individual technique.',
-        'Indoor sneakers and shin guards. No cleats.',
+        'Indoor sneakers and shin guards. <strong>No cleats.</strong>',
         'Each player gets a t-shirt and a ball.',
         '<strong>Space is very limited.</strong> Once we reach max capacity we won\'t be able to add more players.',
         '<strong>Cancellation policy:</strong> no refunds will be processed. No discounts are offered for this program.',
