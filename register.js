@@ -62,7 +62,7 @@
         { label: 'Registration', val: 'Dec 7 – Jan 3' }
       ],
       notes: [
-        'Saturdays, January 30 – March 13, 2027. Mini Stars 11:15 AM – 12:05 PM, Little Stars 12:15 PM – 1:15 PM, Future Stars 1:25 PM – 2:25 PM.',
+        'Saturdays, January 30 – March 13, 2027. Mini Stars 11:05 AM – 12:05 PM, Little Stars 12:15 PM – 1:15 PM, Future Stars 1:25 PM – 2:25 PM.',
         'Indoor sneakers only. No cleats.',
         'Each player gets a t-shirt and a ball.',
         '<strong>Space is very limited.</strong> Once we reach max capacity we won\'t be able to add more players.',
