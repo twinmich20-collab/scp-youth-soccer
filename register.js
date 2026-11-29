@@ -53,7 +53,7 @@
       learnMoreHref: 'recreation.html'
     },
     winter: {
-      title: 'Winter Indoor',
+      title: 'Winter Soccer',
       badge: 'Ages 3–11',
       desc: 'Saturday indoor soccer for Mini Stars, Little Stars, and Future Stars in the David Brearley High School gym.',
       facts: [
@@ -74,7 +74,7 @@
       ctaLabel: 'Continue to registration →',
       ctaHref: 'https://clubs.bluesombrero.com/Default.aspx?tabid=1453370',
       external: true,
-      learnMoreLabel: 'More about Winter Indoor →',
+      learnMoreLabel: 'More about Winter Soccer →',
       learnMoreHref: 'winter.html'
     },
     travel: {
