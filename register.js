@@ -55,20 +55,20 @@
     winter: {
       title: 'Winter Soccer',
       badge: 'Ages 3–11',
-      desc: 'Saturday indoor soccer for Mini Stars, Little Stars, and Future Stars in the David Brearley High School gym.',
+      desc: 'A 7-week indoor program for Mini Stars, Little Stars, and Future Stars in the David Brearley High School gym.',
       facts: [
         { label: 'Ages', val: '3–11' },
-        { label: 'Season', val: 'Jan 30 – Mar 13 · 7 weeks' },
+        { label: 'Season', val: 'Jan 27 – Mar 13 · 7 weeks' },
         { label: 'Registration', val: 'Dec 7 – Jan 3' }
       ],
       notes: [
-        'Saturdays, January 30 – March 13, 2027. Mini Stars 11:05 AM – 12:05 PM, Little Stars 12:15 PM – 1:15 PM, Future Stars 1:25 PM – 2:25 PM.',
+        'Mini Stars: Saturdays 11:05 AM – 12:05 PM, Jan 30 – Mar 13. Little Stars: Saturdays 12:15 PM – 1:15 PM, Jan 30 – Mar 13. Future Stars: Wednesdays 7:30 PM – 8:30 PM, Jan 27 – Mar 10.',
         'Two trainers every session, focused on ball skills and individual technique.',
         'Indoor sneakers only. No cleats.',
         'Each player gets a t-shirt and a ball.',
         '<strong>Space is very limited.</strong> Once we reach max capacity we won\'t be able to add more players.',
         '<strong>Cancellation policy:</strong> no refunds will be processed. No discounts are offered for this program.',
-        'Registration runs December 7 – January 3, or until spots fill.',
+        'Registration opens December 7 at 12:00 AM and closes January 3, or when spots fill.',
         'Costs are listed on the registration page.'
       ],
       ctaLabel: 'Continue to registration →',
