@@ -59,7 +59,7 @@
       facts: [
         { label: 'Ages', val: '3–11' },
         { label: 'Season', val: 'Jan 30 – Mar 13 · 7 weeks' },
-        { label: 'Registration', val: 'Open' }
+        { label: 'Registration', val: 'Dec 7 – Jan 3' }
       ],
       notes: [
         'Saturdays, January 30 – March 13, 2027. Mini Stars 11:15 AM – 12:05 PM, Little Stars 12:15 PM – 1:15 PM, Future Stars 1:25 PM – 2:25 PM.',
@@ -67,10 +67,11 @@
         'Each player gets a t-shirt and a ball.',
         '<strong>Space is very limited.</strong> Once we reach max capacity we won\'t be able to add more players.',
         'No refunds or discounts for this program.',
+        'Registration runs December 7 – January 3, or until spots fill.',
         'Costs are listed on the registration page.'
       ],
       ctaLabel: 'Continue to registration →',
-      ctaHref: '#', // TODO-WINTER-REG-LINK: replace with Winter Indoor registration URL
+      ctaHref: 'https://clubs.bluesombrero.com/Default.aspx?tabid=1453370',
       external: true,
       learnMoreLabel: 'More about Winter Indoor →',
       learnMoreHref: 'winter.html'
