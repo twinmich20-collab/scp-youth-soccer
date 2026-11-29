@@ -496,4 +496,5 @@
   .wsched-card h3 { font-size: 30px; letter-spacing: -0.04em; line-height: 1.05; margin-top: 14px; }
   .wsched-time { margin: 12px 0 0; font-size: 17px; font-weight: 700; color: var(--navy); }
   .wsched-dates { margin: 4px 0 0; font-size: 14px; color: var(--navy-70); }
+  .wsched-desc { margin: 14px 0 0; font-size: 14.5px; line-height: 1.6; color: var(--navy-70); }
   @media (min-width: 780px) { .wsched-grid { grid-template-columns: repeat(3, 1fr); } }
