@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Illustration of a soccer ball on an indoor gym floor">
+  <defs>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c98b4f"/>
+      <stop offset="1" stop-color="#e4b27a"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f1b2d"/>
+      <stop offset="1" stop-color="#1c2c45"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0" r="0.9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ballShade" cx="0.38" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.7" stop-color="#eef0f3"/>
+      <stop offset="1" stop-color="#c9ced6"/>
+    </radialGradient>
+    <clipPath id="ballClip"><circle cx="600" cy="560" r="118"/></clipPath>
+  </defs>
+
+  <!-- back wall -->
+  <rect width="1200" height="340" fill="url(#wall)"/>
+  <rect y="300" width="1200" height="40" fill="#b0252a"/>
+  <!-- ceiling lights -->
+  <g fill="#ffffff" opacity=".9">
+    <rect x="170" y="96" width="140" height="10" rx="5"/>
+    <rect x="530" y="96" width="140" height="10" rx="5"/>
+    <rect x="890" y="96" width="140" height="10" rx="5"/>
+  </g>
+  <rect width="1200" height="340" fill="url(#glow)"/>
+
+  <!-- floor in perspective -->
+  <polygon points="0,340 1200,340 1200,900 0,900" fill="url(#floor)"/>
+  <!-- planks: lines converging toward a vanishing point -->
+  <g stroke="#a86d38" stroke-opacity=".35" stroke-width="2">
+    <line x1="600" y1="340" x2="-600" y2="900"/>
+    <line x1="600" y1="340" x2="-300" y2="900"/>
+    <line x1="600" y1="340" x2="0" y2="900"/>
+    <line x1="600" y1="340" x2="200" y2="900"/>
+    <line x1="600" y1="340" x2="400" y2="900"/>
+    <line x1="600" y1="340" x2="600" y2="900"/>
+    <line x1="600" y1="340" x2="800" y2="900"/>
+    <line x1="600" y1="340" x2="1000" y2="900"/>
+    <line x1="600" y1="340" x2="1200" y2="900"/>
+    <line x1="600" y1="340" x2="1500" y2="900"/>
+    <line x1="600" y1="340" x2="1800" y2="900"/>
+  </g>
+  <g stroke="#a86d38" stroke-opacity=".22" stroke-width="2">
+    <line x1="0" y1="380" x2="1200" y2="380"/>
+    <line x1="0" y1="440" x2="1200" y2="440"/>
+    <line x1="0" y1="530" x2="1200" y2="530"/>
+    <line x1="0" y1="660" x2="1200" y2="660"/>
+    <line x1="0" y1="840" x2="1200" y2="840"/>
+  </g>
+
+  <!-- court lines (navy) -->
+  <g fill="none" stroke="#0f1b2d" stroke-width="7" stroke-opacity=".85">
+    <line x1="0" y1="610" x2="1200" y2="610"/>
+    <ellipse cx="600" cy="610" rx="300" ry="95"/>
+  </g>
+  <!-- goal on back wall line -->
+  <g fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round">
+    <path d="M470 352 V250 H730 V352"/>
+  </g>
+  <g stroke="#ffffff" stroke-opacity=".35" stroke-width="2">
+    <line x1="500" y1="250" x2="500" y2="352"/><line x1="540" y1="250" x2="540" y2="352"/>
+    <line x1="580" y1="250" x2="580" y2="352"/><line x1="620" y1="250" x2="620" y2="352"/>
+    <line x1="660" y1="250" x2="660" y2="352"/><line x1="700" y1="250" x2="700" y2="352"/>
+    <line x1="470" y1="285" x2="730" y2="285"/><line x1="470" y1="320" x2="730" y2="320"/>
+  </g>
+
+  <!-- ball shadow -->
+  <ellipse cx="612" cy="686" rx="118" ry="22" fill="#5a3a1c" opacity=".35"/>
+  <!-- ball -->
+  <circle cx="600" cy="560" r="118" fill="url(#ballShade)"/>
+  <g clip-path="url(#ballClip)" fill="#0f1b2d">
+    <polygon points="600,515 643,546 627,596 573,596 557,546"/>
+    <polygon points="600,442 638,452 643,486 600,500 557,486 562,452"/>
+    <polygon points="690,520 720,560 708,612 672,602 660,556"/>
+    <polygon points="510,520 540,556 528,602 492,612 480,560"/>
+    <polygon points="560,650 640,650 660,690 540,690"/>
+  </g>
+  <g clip-path="url(#ballClip)" stroke="#0f1b2d" stroke-width="4" stroke-opacity=".55" fill="none">
+    <line x1="600" y1="500" x2="600" y2="515"/>
+    <line x1="643" y1="546" x2="660" y2="556"/>
+    <line x1="557" y1="546" x2="540" y2="556"/>
+    <line x1="627" y1="596" x2="645" y2="650"/>
+    <line x1="573" y1="596" x2="555" y2="650"/>
+  </g>
+  <circle cx="600" cy="560" r="118" fill="none" stroke="#0f1b2d" stroke-opacity=".25" stroke-width="3"/>
+</svg>

@@ -65,7 +65,8 @@
   .btn-disabled:hover { transform: none; box-shadow: none; }
 
   @media (min-width: 600px) { .rg-grid { grid-template-columns: 1fr 1fr; } }
-  @media (min-width: 940px) { .rg-grid { grid-template-columns: repeat(4, 1fr); } }
+  @media (min-width: 600px) and (max-width: 1099px) { .rg-grid > .rg-card:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+  @media (min-width: 1100px) { .rg-grid { grid-template-columns: repeat(5, 1fr); } }
 </style>
 </head>
 <body>
@@ -84,6 +85,7 @@
         <a href="programs.html" class="nav-drop-trigger">Programs <span class="caret">▾</span></a>
         <div class="nav-drop-menu">
           <a href="recreation.html">Recreation</a>
+          <a href="winter.html">Winter Indoor</a>
           <a href="travel.html">Travel</a>
           <a href="futsal.html">Futsal</a>
         </div>
@@ -122,6 +124,7 @@
     <a class="mlink" href="programs.html">Programs <span class="ix">/ 02</span></a>
     <div class="msub">
       <a class="msublink" href="recreation.html">Recreation</a>
+      <a class="msublink" href="winter.html">Winter Indoor</a>
       <a class="msublink" href="travel.html">Travel</a>
       <a class="msublink" href="futsal.html">Futsal</a>
     </div>
@@ -153,7 +156,6 @@
 <section class="page-hero">
   <div class="glow phglow"></div>
   <div class="wrap">
-    <span class="eyebrow gold">Start here</span>
     <h1>Find your <span class="masque">program.</span></h1>
     <p class="sub">Pick a program below to see ages, season, and cost — then continue straight to that program's registration or tryout sign-up.</p>
   </div>
@@ -164,8 +166,7 @@
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <span class="eyebrow">Step 1</span>
-        <h2 style="margin-top:12px;">Choose a <span class="masque">program.</span></h2>
+        <h2>Choose a <span class="masque">program.</span></h2>
       </div>
     </div>
 
@@ -176,9 +177,16 @@
       <button class="rg-card" data-program="recreation" type="button">
         <span class="rg-tier">Ages 3–11</span>
         <h3>Recreation</h3>
-        <div class="rg-sub">Fall · Registration closed</div>
+        <div class="rg-sub">Spring 2027 · Coming soon</div>
         <p>Fun-first soccer that builds coordination, confidence, and a love of the game.</p>
         <span class="rg-pick">See details</span>
+      </button>
+      <button class="rg-card" data-program="winter" type="button">
+        <span class="rg-tier">Ages 3–11</span>
+        <h3>Winter Indoor</h3>
+        <div class="rg-sub">Indoor · Saturdays</div>
+        <p>Indoor soccer on the gym floor at David Brearley High School. Space is very limited.</p>
+        <span class="rg-pick">Select Winter Indoor</span>
       </button>
       <button class="rg-card" data-program="travel" type="button">
         <span class="rg-tier">Ages 8–15</span>
@@ -225,6 +233,7 @@
         <div class="fcol">
           <h4>Programs</h4>
           <a href="recreation.html">Recreation</a>
+          <a href="winter.html">Winter Indoor</a>
           <a href="travel.html">Travel</a>
           <a href="tryouts.html">Travel Tryouts</a>
           <a href="futsal.html">Futsal</a>

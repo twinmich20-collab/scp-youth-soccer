@@ -36,22 +36,44 @@
     recreation: {
       title: 'Recreation',
       badge: 'Ages 3–11',
-      desc: 'Fun-first, in-town soccer for Mini Stars, Little Stars, and Future Stars — 7 weeks each fall, run with the Kenilworth Recreation Department.',
+      desc: 'Fun-first, in-town soccer for Mini Stars, Little Stars, and Future Stars, run with the Kenilworth Recreation Department.',
       facts: [
         { label: 'Ages', val: '3–11' },
-        { label: 'Season', val: 'Fall · 7 weeks' },
-        { label: 'Registration', val: 'Closed' }
+        { label: 'Next season', val: 'Spring 2027' },
+        { label: 'Registration', val: 'Coming soon' }
       ],
       notes: [
         'Open to local and out-of-town residents — no tryout required.',
-        'Bring shin guards, cleats, and a water bottle to every session.',
-        'See the Recreation page for the current season schedule.'
+        'Bring shin guards, cleats, and a water bottle to every session.'
       ],
-      ctaLabel: 'Registration is closed',
+      ctaLabel: 'Registration coming soon',
       ctaDisabled: true,
-      ctaNote: 'Fall 2026 recreation registration has closed. Registration for Fall 2027 typically opens in June — check back here, or see the season schedule for current team info.',
-      learnMoreLabel: 'See the season schedule →',
+      ctaNote: 'Fall 2026 Recreation is now closed. Spring 2027 Recreation is coming soon — details and registration will be posted as soon as they\'re set. Check back here or on the Recreation page.',
+      learnMoreLabel: 'More about Recreation →',
       learnMoreHref: 'recreation.html'
+    },
+    winter: {
+      title: 'Winter Indoor',
+      badge: 'Ages 3–11',
+      desc: 'Saturday indoor soccer for Mini Stars, Little Stars, and Future Stars in the David Brearley High School gym.',
+      facts: [
+        { label: 'Ages', val: '3–11' },
+        { label: 'Season', val: 'Jan 30 – Mar 13 · 7 weeks' },
+        { label: 'Registration', val: 'Open' }
+      ],
+      notes: [
+        'Saturdays, January 30 – March 13, 2027. Mini Stars 11:15 AM – 12:05 PM, Little Stars 12:15 PM – 1:15 PM, Future Stars 1:25 PM – 2:25 PM.',
+        'Indoor sneakers only. No cleats.',
+        'Each player gets a t-shirt and a ball.',
+        '<strong>Space is very limited.</strong> Once we reach max capacity we won\'t be able to add more players.',
+        'No refunds or discounts for this program.',
+        'Costs are listed on the registration page.'
+      ],
+      ctaLabel: 'Continue to registration →',
+      ctaHref: '#', // TODO-WINTER-REG-LINK: replace with Winter Indoor registration URL
+      external: true,
+      learnMoreLabel: 'More about Winter Indoor →',
+      learnMoreHref: 'winter.html'
     },
     travel: {
       title: 'Travel',
@@ -186,9 +208,18 @@
     }
   }
 
+  // The details panel sits below the stacked cards on narrow screens, so
+  // bring it into view after a program is picked (or preselected via URL).
+  function revealPanel() {
+    if (window.matchMedia('(max-width: 939px)').matches) {
+      panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
   grid.querySelectorAll('.rg-card:not(.disabled)').forEach(function (card) {
     card.addEventListener('click', function () {
       render(card.getAttribute('data-program'), null);
+      revealPanel();
     });
   });
 
@@ -197,5 +228,6 @@
   var initialTier = params.get('tier');
   if (initial && PROGRAMS[initial]) {
     render(initial, initialTier);
+    revealPanel();
   }
 })();
