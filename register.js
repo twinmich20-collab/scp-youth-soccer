@@ -67,7 +67,7 @@
         'Indoor sneakers only. No cleats.',
         'Each player gets a t-shirt and a ball.',
         '<strong>Space is very limited.</strong> Once we reach max capacity we won\'t be able to add more players.',
-        'No refunds or discounts for this program.',
+        '<strong>Cancellation policy:</strong> no refunds will be processed. No discounts are offered for this program.',
         'Registration runs December 7 – January 3, or until spots fill.',
         'Costs are listed on the registration page.'
       ],
